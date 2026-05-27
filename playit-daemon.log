@@ -1,0 +1,89 @@
+[2m2026-05-27T11:01:40.492030Z[0m [32m INFO[0m [2mplayitd::daemon[0m[2m:[0m Starting playitd [3msocket_path[0m[2m=[0mNone [3msecret_path[0m[2m=[0mSome("/root/.config/playit_gg/playit.toml") [3mversion[0m[2m=[0m1.0.4
+[2m2026-05-27T11:01:41.182670Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::address_selector[0m[2m:[0m trying to establish tunnel connection [3maddr[0m[2m=[0m[2602:fbaf:840:1::1]:5525
+[2m2026-05-27T11:01:41.182741Z[0m [31mERROR[0m [2mplayit_agent_core::agent_control::address_selector[0m[2m:[0m failed to send initial ping [3merror[0m[2m=[0mOs { code: 101, kind: NetworkUnreachable, message: "Network unreachable" } [3maddr[0m[2m=[0m[2602:fbaf:840:1::1]:5525
+[2m2026-05-27T11:01:41.182758Z[0m [31mERROR[0m [2mplayit_agent_core::agent_control::address_selector[0m[2m:[0m failed to ping tunnel server
+[2m2026-05-27T11:01:41.182770Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::address_selector[0m[2m:[0m trying to establish tunnel connection [3maddr[0m[2m=[0m209.25.143.1:5525
+[2m2026-05-27T11:01:41.187220Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::address_selector[0m[2m:[0m got initial pong from tunnel server [3mpong[0m[2m=[0mPong { request_now: 1779879701182, server_now: 1779879701227, server_id: 2, data_center_id: 28, client_addr: 4.240.18.226:5136, tunnel_addr: 209.25.143.1:5525, session_expire_at: None }
+[2m2026-05-27T11:01:41.465092Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::connected_control[0m[2m:[0m register queued, waiting 1s
+[2m2026-05-27T11:01:42.471429Z[0m [33m WARN[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m session expired [3mreason[0m[2m=[0mSessionNotSetup
+[2m2026-05-27T11:01:42.765491Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m authenticate control [3mlast_pong[0m[2m=[0mPong { request_now: 1779879701182, server_now: 1779879701227, server_id: 2, data_center_id: 28, client_addr: 4.240.18.226:5136, tunnel_addr: 209.25.143.1:5525, session_expire_at: None }
+[2m2026-05-27T11:01:42.765571Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m send KeepAlive [3mtime_till_expire[0m[2m=[0m298740
+[2m2026-05-27T11:01:42.769817Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m agent registered [3mdetails[0m[2m=[0mAgentRegistered { id: AgentSessionId { session_id: 30314, account_id: 797837, agent_id: 6185185 }, expires_at: 1779880001505 }
+[2m2026-05-27T11:01:43.786093Z[0m [33m WARN[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m session expired [3mreason[0m[2m=[0mSessionNotSetup
+[2m2026-05-27T11:01:44.082920Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m authenticate control [3mlast_pong[0m[2m=[0mPong { request_now: 1779879702765, server_now: 1779879702810, server_id: 2, data_center_id: 28, client_addr: 4.240.18.226:5136, tunnel_addr: 209.25.143.1:5525, session_expire_at: Some(1779880001505) }
+[2m2026-05-27T11:01:46.115811Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:01:46.120144Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:01:58.322301Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:01:58.326556Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:02:08.393437Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m New TCP Client [3mdetails[0m[2m=[0mNewClient { connect_addr: 147.185.221.19:63351, peer_addr: 103.55.146.219:37870, data_center_id: 28, tunnel_id: 3895705, port_offset: 0, claim_instructions: ClaimInstructions { address: 209.25.143.2:41738, token: 2c006b93b9dd13f777673792db93ee29ba2b4ea30a6a16cf3000000000000c2c8d00000000005e60e100000000003b7199062aa30a000000001c0000000000000002000500252400ff051d616e797468696e672d62697264732e676c2e6a6f696e6d632e6c696e6b63dd01bffe6ac50919dff8fb26b6da75fbd296 } } [3mid[0m[2m=[0m1
+[2m2026-05-27T11:02:08.394263Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:02:08.398539Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:02:08.710298Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:02:08.749617Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:02:09.862690Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m New TCP Client [3mdetails[0m[2m=[0mNewClient { connect_addr: 147.185.221.19:63351, peer_addr: 103.55.146.219:37880, data_center_id: 28, tunnel_id: 3895705, port_offset: 0, claim_instructions: ClaimInstructions { address: 209.25.143.2:41738, token: 2c006a93b9dd13f777673792db93f81838e5f3a30a6a16cf3100000000000c2c8d00000000005e60e100000000003b7199d8d0a30a000000001c0000000000000002000000242300ff051c616e797468696e672d62697264732e676c2e61742e706c792e67672ef777020a951669982e1319e0dd7afc75811b36 } } [3mid[0m[2m=[0m2
+[2m2026-05-27T11:02:10.286469Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m New TCP Client [3mdetails[0m[2m=[0mNewClient { connect_addr: 147.185.221.19:63351, peer_addr: 103.55.146.219:37882, data_center_id: 28, tunnel_id: 3895705, port_offset: 0, claim_instructions: ClaimInstructions { address: 209.25.143.2:41738, token: 2c006793b9dd13f777673792db93fa4f312e26a30a6a16cf3200000000000c2c8d00000000005e60e100000000003b7199d006a30a000000001c000000000000000200020021414d4d48001b616e797468696e672d62697264732e676c2e61742e706c792e6767857a1d4811b535c2e4e61757a2795163 } } [3mid[0m[2m=[0m3
+[2m2026-05-27T11:02:10.385163Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:02:10.385680Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:02:10.420676Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m New TCP Client [3mdetails[0m[2m=[0mNewClient { connect_addr: 147.185.221.19:63351, peer_addr: 103.55.146.219:37894, data_center_id: 28, tunnel_id: 3895705, port_offset: 0, claim_instructions: ClaimInstructions { address: 209.25.143.2:41738, token: 2c006793b9dd13f777673792db9406824969eca30a6a16cf3200000000000c2c8d00000000005e60e100000000003b719906cca30a000000001c000000000000000200030021414d4d48001b616e797468696e672d62697264732e676c2e61742e706c792e676791624aacc5edbe19a10b76ec177ecc6d } } [3mid[0m[2m=[0m4
+[2m2026-05-27T11:02:10.802936Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:02:10.803584Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:02:12.473603Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m clear old: 90s since tunnel data [3mid[0m[2m=[0m1
+[2m2026-05-27T11:02:12.473652Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m clear old: 90s since tunnel data [3mid[0m[2m=[0m3
+[2m2026-05-27T11:02:12.473671Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m clear old: 90s since tunnel data [3mid[0m[2m=[0m4
+[2m2026-05-27T11:02:17.840283Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:02:17.845246Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:02:26.000192Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:02:26.004362Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:02:35.181846Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:02:35.189789Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:02:43.323342Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m send KeepAlive [3mtime_till_expire[0m[2m=[0m238131
+[2m2026-05-27T11:02:43.327950Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m agent registered [3mdetails[0m[2m=[0mAgentRegistered { id: AgentSessionId { session_id: 30314, account_id: 797837, agent_id: 6185185 }, expires_at: 1779880001505 }
+[2m2026-05-27T11:02:45.638107Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:02:45.642292Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:02:55.805911Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:02:55.810249Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:03:05.956819Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:03:05.961104Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:03:16.407412Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:03:16.411561Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:03:25.549397Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:03:25.553543Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:03:35.707045Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:03:35.711183Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:03:43.828355Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m send KeepAlive [3mtime_till_expire[0m[2m=[0m239491
+[2m2026-05-27T11:03:43.832565Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m agent registered [3mdetails[0m[2m=[0mAgentRegistered { id: AgentSessionId { session_id: 30314, account_id: 797837, agent_id: 6185185 }, expires_at: 1779880063369 }
+[2m2026-05-27T11:03:45.859454Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:03:46.139140Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:03:56.288966Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:03:56.293143Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:04:06.460074Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:04:06.464296Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:04:16.635682Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:04:16.911033Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:04:26.057285Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:04:26.061886Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:04:36.217599Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:04:36.221706Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:04:44.343453Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m send KeepAlive [3mtime_till_expire[0m[2m=[0m239478
+[2m2026-05-27T11:04:44.347632Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m agent registered [3mdetails[0m[2m=[0mAgentRegistered { id: AgentSessionId { session_id: 30314, account_id: 797837, agent_id: 6185185 }, expires_at: 1779880123874 }
+[2m2026-05-27T11:04:46.379655Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:04:46.383896Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:04:56.837625Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:04:56.841778Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:05:06.995319Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:05:06.999448Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:05:16.143825Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:05:16.147953Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:05:25.578561Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:05:25.583948Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:05:35.751053Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:05:35.755425Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received
+[2m2026-05-27T11:05:43.924843Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:05:43.925203Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:05:44.363435Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_clients[0m[2m:[0m New TCP Client [3mdetails[0m[2m=[0mNewClient { connect_addr: 147.185.221.19:63351, peer_addr: 103.55.146.219:47624, data_center_id: 28, tunnel_id: 3895705, port_offset: 0, claim_instructions: ClaimInstructions { address: 209.25.143.2:41738, token: 2c006b93b9dd13f777673792dbba08a5347149a30a6a16d00800000000000c2c8d00000000005e60e100000000003b7199e625a30a000000001c0000000000000002000000252400ff051d616e797468696e672d62697264732e676c2e6a6f696e6d632e6c696e6b63dd019410c91950a39d30b82fa45d71189c2b } } [3mid[0m[2m=[0m5
+[2m2026-05-27T11:05:44.363582Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::maintained_control[0m[2m:[0m send KeepAlive [3mtime_till_expire[0m[2m=[0m239974
+[2m2026-05-27T11:05:44.367950Z[0m [32m INFO[0m [2mplayit_agent_core::agent_control::established_control[0m[2m:[0m agent registered [3mdetails[0m[2m=[0mAgentRegistered { id: AgentSessionId { session_id: 30314, account_id: 797837, agent_id: 6185185 }, expires_at: 1779880184390 }
+[2m2026-05-27T11:05:44.645203Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:05:44.646335Z[0m [32m INFO[0m [2mplayit_agent_core::network::tcp::tcp_pipe[0m[2m:[0m pipe ended due to EOF
+[2m2026-05-27T11:05:46.393054Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp channel requires auth, sent auth request
+[2m2026-05-27T11:05:46.397313Z[0m [32m INFO[0m [2mplayit_agent_core::playit_agent[0m[2m:[0m udp session details received

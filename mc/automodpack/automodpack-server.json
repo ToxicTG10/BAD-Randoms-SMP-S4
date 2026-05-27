@@ -1,0 +1,36 @@
+{
+  "DO_NOT_CHANGE_IT": 2,
+  "modpackName": "",
+  "modpackHost": true,
+  "generateModpackOnStart": false,
+  "syncedFiles": [],
+  "allowEditsInFiles": [
+    "/mods/**",
+    "/global_packs/required_resources/**",
+    "/config/**",
+    "/options.txt"
+  ],
+  "forceCopyFilesToStandardLocation": [],
+  "nonModpackFilesToDelete": {},
+  "autoExcludeServerSideMods": true,
+  "autoExcludeUnnecessaryFiles": true,
+  "requireAutoModpackOnClient": false,
+  "nagUnModdedClients": true,
+  "nagMessage": "This server provides dedicated modpack through AutoModpack!",
+  "nagClickableMessage": "Contact the server owner for more information.",
+  "nagClickableLink": "https://discord.gg/j7QanPngfJ",
+  "bindAddress": "",
+  "bindPort": -1,
+  "addressToSend": "",
+  "portToSend": -1,
+  "disableInternalTLS": false,
+  "requireMagicPackets": false,
+  "updateIpsOnEveryStart": false,
+  "bandwidthLimit": 0,
+  "validateSecrets": true,
+  "secretLifetime": 336,
+  "selfUpdater": false,
+  "acceptedLoaders": [
+    "fabric"
+  ]
+}

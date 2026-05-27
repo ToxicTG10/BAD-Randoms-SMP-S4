@@ -1,0 +1,950 @@
+{
+  "modpackName": "",
+  "automodpackVersion": "4.0.5",
+  "loader": "fabric",
+  "loaderVersion": "0.19.2",
+  "mcVersion": "1.21.1",
+  "list": [
+    {
+      "file": "/mods/geyser-fabric-Geyser-Fabric-2.4.4-b705.jar",
+      "size": "16816926",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4bc3d8c1a9c621c602dee09698c0bff87d320e91",
+      "murmur": "4283991945"
+    },
+    {
+      "file": "/mods/BOMD-1.10.2-1.21.1.jar",
+      "size": "2679483",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "98d20fba57e2ecbf309e15285449cb91eee19bda",
+      "murmur": "1936575364"
+    },
+    {
+      "file": "/mods/dungeons-and-taverns-v4.4.4.jar",
+      "size": "24859360",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "68c6f0dea960ce94f55f1f05d8893623da207be8",
+      "murmur": "1343841664"
+    },
+    {
+      "file": "/mods/endrem_additions-fabric-1.1.0.jar",
+      "size": "95181",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2463c7128870fc6f39e2bb9882564f0f42a5e037",
+      "murmur": "3257901033"
+    },
+    {
+      "file": "/mods/geyser-fabric-Geyser-Fabric-2.4.4-b705 copy.jar",
+      "size": "16816926",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4bc3d8c1a9c621c602dee09698c0bff87d320e91",
+      "murmur": "4283991945"
+    },
+    {
+      "file": "/mods/skinrestorer-2.7.0+1.21-fabric.jar",
+      "size": "253954",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "c7c7a07c65c31eab292c4d8594f8a14c1f21db69",
+      "murmur": "1059453493"
+    },
+    {
+      "file": "/mods/rrls-5.0.10+mc1.21.1-fabric.jar",
+      "size": "172463",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "ea0465c3191eb78696aa44434a46af2bac013f11",
+      "murmur": "793453082"
+    },
+    {
+      "file": "/mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "size": "20723",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "14628ba309d876cfefc4cef864a66ef12812066c",
+      "murmur": "1960002860"
+    },
+    {
+      "file": "/mods/moogs_structures-fabric-1.21.1-2.0.4.jar",
+      "size": "244626",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "1f98cf5bb6621aeed98b01fd5db4f2b8b1398c22",
+      "murmur": "2010226740"
+    },
+    {
+      "file": "/mods/enhancedblockentities-0.10.2+1.21.jar",
+      "size": "201157",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "d81359d77fc7c5437f3e83e519dc2f869300f0cd",
+      "murmur": "325135690"
+    },
+    {
+      "file": "/mods/c2me-fabric-mc1.21.1-0.3.0+alpha.0.364.jar",
+      "size": "4687748",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "c7c21c60480dea01f9b173bdaf750bb5eec0c9cb",
+      "murmur": "3546754298"
+    },
+    {
+      "file": "/mods/sodium-fabric-0.6.13+mc1.21.1.jar",
+      "size": "1297761",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "928a2598178c3a58b0638bab842f467d2e49251a",
+      "murmur": "4286610893"
+    },
+    {
+      "file": "/mods/owo-lib-0.13.0-alpha.15+1.21.jar",
+      "size": "1963544",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "5042f3b15df7cdbb058436bb105aedf826f39d3c",
+      "murmur": "342565756"
+    },
+    {
+      "file": "/mods/sodium-extra-fabric-0.6.0+mc1.21.1.jar",
+      "size": "373661",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "66160fac4fdb9ddd854c5ed068fc329d24d09fd1",
+      "murmur": "252571872"
+    },
+    {
+      "file": "/mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+      "size": "217532",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c",
+      "murmur": "4058804732"
+    },
+    {
+      "file": "/mods/BiomesOPlenty-fabric-1.21.1-21.1.0.13.jar",
+      "size": "22349734",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2b85329a1862b04c9e27e12272b6056378839bf2",
+      "murmur": "3884345716"
+    },
+    {
+      "file": "/mods/entityculling-fabric-1.10.2-mc1.21.1.jar",
+      "size": "1592870",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "7d78734241d291d2abea47ffacb4ea377cf83982",
+      "murmur": "2236465369"
+    },
+    {
+      "file": "/mods/particle_core-0.3.3+1.21.jar",
+      "size": "147812",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "21134697c26b73cde41d1575c725ab30736d6b17",
+      "murmur": "4022311035"
+    },
+    {
+      "file": "/mods/YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar",
+      "size": "587855",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "1ef8824995ea5e4e556b354d3195a3187aa1602f",
+      "murmur": "1028342049"
+    },
+    {
+      "file": "/mods/YungsApi-1.21.1-Fabric-5.1.6.jar",
+      "size": "1257492",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "771a83c415c58ead861a6a7674c676e31d7573c0",
+      "murmur": "3063341064"
+    },
+    {
+      "file": "/mods/ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
+      "size": "177266",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2ce889d9b1b210eef005ea03c3bbb39289c26e3f",
+      "murmur": "581288810"
+    },
+    {
+      "file": "/mods/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+      "size": "615927",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "109ff2fb19cd42d1731ea4ed17efbd9b5c1187dc",
+      "murmur": "3367672168"
+    },
+    {
+      "file": "/global_packs/required_resources/FA+Objects-v2.1.1.zip",
+      "size": "142288",
+      "type": "other",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "dd7adf0e8bdf4d9e4509476156b6d3b2687635ca"
+    },
+    {
+      "file": "/mods/Terralith_1.21.x_v2.5.8.jar",
+      "size": "3115385",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "bee0cfb1a8cd4bf3d96bccea224fb45d74de9085",
+      "murmur": "3647687006"
+    },
+    {
+      "file": "/mods/krypton-0.2.8.jar",
+      "size": "161045",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50",
+      "murmur": "1419355547"
+    },
+    {
+      "file": "/mods/placeholder-api-2.4.2+1.21.jar",
+      "size": "232325",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+      "murmur": "2589927179"
+    },
+    {
+      "file": "/mods/Oh-The-Biomes-Weve-Gone-Fabric-2.5.5.jar",
+      "size": "20726949",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2b5e3c641eadca45015d478b8a31385d1f8a1e87",
+      "murmur": "1389116417"
+    },
+    {
+      "file": "/global_packs/required_resources/FreshAnimations_v1.10.4.zip",
+      "size": "850941",
+      "type": "other",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "73db740a6868e043c5e615c036fca2c912615b6e"
+    },
+    {
+      "file": "/mods/bclib-21.0.13.jar",
+      "size": "1486843",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "6a46eb6a8fb9cc0adb878b0ad12555834078c2b3",
+      "murmur": "2871095783"
+    },
+    {
+      "file": "/mods/YungsBetterJungleTemples-1.21.1-Fabric-3.1.2.jar",
+      "size": "923910",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e07884b736c40c6bc7632eb6ae57b7642f96128f",
+      "murmur": "2808602548"
+    },
+    {
+      "file": "/mods/punchy-2.5.5b-fabric-1.21.1.jar",
+      "size": "1667796",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2e54e546669c26b7ef869153ff19cb4352bb09c7",
+      "murmur": "3804482161"
+    },
+    {
+      "file": "/mods/BetterF3-11.0.3-Fabric-1.21.1.jar",
+      "size": "1810710",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "22442f5594bd537ab603cb36fba70363ebb7992a",
+      "murmur": "3006790195"
+    },
+    {
+      "file": "/mods/fast-ip-ping-v1.0.11-mc1.21.1-fabric.jar",
+      "size": "10198",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "219fa634a1087af5cb8af30e5f5b43613f8ccc89",
+      "murmur": "2618904227"
+    },
+    {
+      "file": "/mods/immersive_aircraft-1.4.3+1.21.1-fabric.jar",
+      "size": "2433868",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "19ddd0398996f51e9970064fa32e77f99cd72a65",
+      "murmur": "2870272261"
+    },
+    {
+      "file": "/mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+      "size": "52188",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "ea0dd2747e5d52d1b64dd29498e59602e79d9b69",
+      "murmur": "3974272920"
+    },
+    {
+      "file": "/mods/notenoughanimations-fabric-1.12.3-mc1.21.1.jar",
+      "size": "1947006",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "3e9eba1d6192e4a3bfce34323f6b1a6cefed8577",
+      "murmur": "531113423"
+    },
+    {
+      "file": "/mods/worldweaver-21.0.13.jar",
+      "size": "2364215",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "01e7196395386bbddc3ff7d47fe37869a850cecd",
+      "murmur": "386409510"
+    },
+    {
+      "file": "/mods/entity_texture_features_1.21-fabric-7.1.jar",
+      "size": "745421",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2020e3884ada68d7aba1d54f182d32d511c40e5f",
+      "murmur": "3760693817"
+    },
+    {
+      "file": "/mods/voicechat-fabric-1.21.1-2.6.17.jar",
+      "size": "5353254",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "bdb1c5afb850b52d44222edd895d307c254f6302",
+      "murmur": "1046420913"
+    },
+    {
+      "file": "/mods/YungsBetterEndIsland-1.21.1-Fabric-3.1.2.jar",
+      "size": "522278",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "22baef6e01ec03f9c340ce79750954557ef0a758",
+      "murmur": "460900966"
+    },
+    {
+      "file": "/mods/MoogsVoyagerStructures-1.21-5.0.11.jar",
+      "size": "1919526",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "b76969dccad434b7a3576da608651ea4b7708064",
+      "murmur": "3071010425"
+    },
+    {
+      "file": "/mods/Floodgate-Fabric-2.2.4-b38.jar",
+      "size": "2631453",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "05c1ed616e72078b1bb2b1248e743e49f13b7aab",
+      "murmur": "1405571972"
+    },
+    {
+      "file": "/mods/ferritecore-7.0.3-fabric.jar",
+      "size": "123450",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+      "murmur": "1285178334"
+    },
+    {
+      "file": "/mods/cloth-config-15.0.140-fabric.jar",
+      "size": "1157166",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
+      "murmur": "1877101333"
+    },
+    {
+      "file": "/mods/biolith-fabric-3.0.11.jar",
+      "size": "214239",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "96a71f75ddbc93bc1f3bec5ced6040113d41283f",
+      "murmur": "4121034864"
+    },
+    {
+      "file": "/global_packs/required_resources/FA+Emissive-v1.6.zip",
+      "size": "93695",
+      "type": "other",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "9ded93d65124d02bdccd0c5700271da69e283c7f"
+    },
+    {
+      "file": "/mods/BadOptimizations-2.4.1-1.21.1.jar",
+      "size": "283566",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "1461d8e46391efd32a3085150e86094c9f6f5c9d",
+      "murmur": "3053351722"
+    },
+    {
+      "file": "/mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "size": "471258",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872",
+      "murmur": "4091424383"
+    },
+    {
+      "file": "/mods/fastquit-3.0.0+1.20.6.jar",
+      "size": "58822",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "9c4bf4fc3292d627fe0eff85a96672a15f27338c",
+      "murmur": "160758550"
+    },
+    {
+      "file": "/mods/PuzzlesLib-v21.1.44-1.21.1-Fabric.jar",
+      "size": "1386829",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4818587d5de6e3fb8cc9a78d5ca8665a112588ff",
+      "murmur": "1917134891"
+    },
+    {
+      "file": "/mods/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+      "size": "233392",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "15bb7a4f27eaa13b755edac496c1c9d502843827",
+      "murmur": "3538944638"
+    },
+    {
+      "file": "/mods/YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar",
+      "size": "1033207",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "cdefe7b69ea8f3d14dffbad19024a85cccc9478a",
+      "murmur": "4134096979"
+    },
+    {
+      "file": "/global_packs/required_resources/HyperPunchy-v2.5+.zip",
+      "size": "1193703",
+      "type": "other",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "244f180a03bdcbe4333e3535cadf4e83762d0c47"
+    },
+    {
+      "file": "/mods/fabric-language-kotlin-1.13.11+kotlin.2.3.21.jar",
+      "size": "7813444",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "b6190b247c557c493dc4204121744f289a1d1837",
+      "murmur": "3596689969"
+    },
+    {
+      "file": "/mods/lithostitched-1.7.7-fabric-21.1.jar",
+      "size": "797027",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "92e54c5d3f3d57b8fc317285f933044c24700f7e",
+      "murmur": "1889849351"
+    },
+    {
+      "file": "/mods/noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+      "size": "216393",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "b202a0d63069ad80a802bb20936b254252a4dae0",
+      "murmur": "3217357409"
+    },
+    {
+      "file": "/mods/midnightlib-fabric-1.9.3+1.21.1.jar",
+      "size": "58781",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "6595a90351e827b99b36fa2c6ef1dde1a4c8fdf1",
+      "murmur": "1690496806"
+    },
+    {
+      "file": "/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "size": "633065",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+      "murmur": "4152126359"
+    },
+    {
+      "file": "/mods/YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar",
+      "size": "736418",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "99096e90aba45f3fb4eec5b9daa8acdb6497fa72",
+      "murmur": "2371826613"
+    },
+    {
+      "file": "/mods/YungsBetterOceanMonuments-1.21.1-Fabric-4.1.2.jar",
+      "size": "1150417",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e8b566f5c941018cbd0bf8a32aa4c4ea3a410bfd",
+      "murmur": "3286228850"
+    },
+    {
+      "file": "/mods/forcecloseloadingscreen-2.2.3.jar",
+      "size": "115043",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "58a3ba92c29cbe914c18cc1e9c336616b7899ded",
+      "murmur": "3137831690"
+    },
+    {
+      "file": "/mods/regions-unexplored-0.6+beta4-fabric-21.1.jar",
+      "size": "6796799",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "90c35e164545badb6047cf9b181c79eb215bbdc5",
+      "murmur": "1000279857"
+    },
+    {
+      "file": "/mods/GlitchCore-fabric-1.21.1-2.1.0.2.jar",
+      "size": "329237",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e2aa2bbeb043a8e49f5645e3f3248e7c764ce1b6",
+      "murmur": "3428623616"
+    },
+    {
+      "file": "/mods/sodiumoptionsapi-fabric-1.0.10-1.21.1.jar",
+      "size": "903592",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "ca8c29ad2481ab5fe81095181541d183fa7faf19",
+      "murmur": "2511714689"
+    },
+    {
+      "file": "/mods/MutantMonsters-v21.1.1-1.21.1-Fabric.jar",
+      "size": "1318293",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "ea07a218e3c5a7e342505d33ca19d896ba5afd53",
+      "murmur": "59216831"
+    },
+    {
+      "file": "/mods/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "size": "337990",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4a969dae334681103d3a0977b9448be0c7f4fe07",
+      "murmur": "2569158424"
+    },
+    {
+      "file": "/mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
+      "size": "14850",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "534ba30ec8a7ea23048a507d02a651b6ddcaf523",
+      "murmur": "2002032548"
+    },
+    {
+      "file": "/mods/cristellib-fabric-1.21.1-3.1.5.jar",
+      "size": "584503",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e2f4f6697e7d7c3c864a48b312aab1e67cfe4de4",
+      "murmur": "701892006"
+    },
+    {
+      "file": "/mods/MoogsEndStructures-1.21-2.0.3.jar",
+      "size": "1210283",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "8725f8fa38ab3f3fd6e8627bf2f8f7f908ec2e51",
+      "murmur": "2259590627"
+    },
+    {
+      "file": "/mods/DungeonsAriseSevenSeas-1.21.x-1.0.4-fabric.jar",
+      "size": "250298",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "6eb17659981d37106c84149643c5b10073d220d8",
+      "murmur": "4151983111"
+    },
+    {
+      "file": "/mods/Oh-The-Trees-Youll-Grow-fabric-1.21.1-5.3.2.jar",
+      "size": "165002",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "a0354ecd25722fdc389a2a65dc6d30b4e6a1357c",
+      "murmur": "2808475990"
+    },
+    {
+      "file": "/mods/reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar",
+      "size": "81067",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "c72f07a8f139f0420cbce29bd9eb29fb24db427f",
+      "murmur": "1957765779"
+    },
+    {
+      "file": "/mods/sound-physics-remastered-fabric-1.21.1-1.5.1.jar",
+      "size": "205671",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "07d9f758338ad5be38b7fa1eb32c71a7c4840ea0",
+      "murmur": "3301089618"
+    },
+    {
+      "file": "/mods/servercore-fabric-1.5.17+1.21.1.jar",
+      "size": "897648",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "fd1c281c2e54185678c161ef4978c5f4dca2a97d",
+      "murmur": "407186807"
+    },
+    {
+      "file": "/mods/cardinal-components-api-6.1.3.jar",
+      "size": "229645",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e762f5205c0fd0f9bed1c04432bf9b51ec832882",
+      "murmur": "257328380"
+    },
+    {
+      "file": "/mods/globalpacks-fabric-1.21.1-21.0.6.jar",
+      "size": "394707",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "6a0c4ccf2a8bc916173defc3c49c8e95285e66b9",
+      "murmur": "989375851"
+    },
+    {
+      "file": "/mods/endrem-fabric-1.21.X-6.0.2.jar",
+      "size": "942507",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e1165686cceea97d138a50ef2cddb4cd73fe4373",
+      "murmur": "3201318569"
+    },
+    {
+      "file": "/mods/Chunky-Fabric-1.4.23.jar",
+      "size": "342979",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "6c8098fc0f124c7b6492de60db0108747f7f9821",
+      "murmur": "3775061967"
+    },
+    {
+      "file": "/mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+      "size": "909660",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "1596a14713ed6c1d9deb5a3a328774e9bfa39de6",
+      "murmur": "3796337073"
+    },
+    {
+      "file": "/mods/geckolib-fabric-1.21.1-4.8.4.jar",
+      "size": "653722",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4285fbb6222b5b49869aea8a3a2f67c086b1c8bc",
+      "murmur": "3905875443"
+    },
+    {
+      "file": "/mods/better-nether-21.0.11.jar",
+      "size": "23145216",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "c6dcee6fd46d25d0bf2246549efd3da96ce45769",
+      "murmur": "3475626280"
+    },
+    {
+      "file": "/mods/repurposed_structures-7.5.20+1.21.1-fabric.jar",
+      "size": "8196355",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "70e3912bc5dac51ec782402c7df5a300438c64e7",
+      "murmur": "2715229768"
+    },
+    {
+      "file": "/mods/fabric-api-0.116.12+1.21.1.jar",
+      "size": "2427037",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "90cd4212da24365fae24c0090234b053094b218b",
+      "murmur": "2474271684"
+    },
+    {
+      "file": "/mods/sodiumdynamiclights-fabric-1.0.10-1.21.1.jar",
+      "size": "899434",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "11bff7127c2d01a97c931cda6012c8d2c3e1f39f",
+      "murmur": "1463640626"
+    },
+    {
+      "file": "/global_packs/required_resources/Modded Swords x Punchy! 1.21.1 v1.3.1.zip",
+      "size": "224745",
+      "type": "other",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "33c03370e68e2d49b5def9012431d2d63659eec1"
+    },
+    {
+      "file": "/mods/AdditionalStructures-1.21.x-(v.5.1.0-fabric).jar",
+      "size": "1548559",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "fbbe59476d5e2c8f5e0a51211bcfb554d97239d3",
+      "murmur": "736168697"
+    },
+    {
+      "file": "/mods/fzzy_config-0.7.6+1.21.jar",
+      "size": "2365335",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "cff21f254e911a323fe49015d12e548d3e3b8d7c",
+      "murmur": "634646343"
+    },
+    {
+      "file": "/mods/spawnanimations-v1.11.4-mc1.17-26.1.1-mod.jar",
+      "size": "226177",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e633b89857e1ec64392e6868c493d43d4e5e8278",
+      "murmur": "357674708"
+    },
+    {
+      "file": "/mods/illagerwarship-1.0.0- Fabric 1.21.1.jar",
+      "size": "75997",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "e0a87e3297d8ed3811148e21805d53a7e2dc5817",
+      "murmur": "276614907"
+    },
+    {
+      "file": "/mods/Corgilib-Fabric-1.21.1-5.0.0.9.jar",
+      "size": "692956",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "f7e6fe57bda81780b0980645b11d64a7b8c921a6",
+      "murmur": "3927480174"
+    },
+    {
+      "file": "/mods/smallships-fabric-1.21.1-2.0.0-b2.1.jar",
+      "size": "2412151",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "07dd4538868de7c43184e696ed5c171962bf3e23",
+      "murmur": "3597182846"
+    },
+    {
+      "file": "/mods/YungsBetterWitchHuts-1.21.1-Fabric-4.1.1.jar",
+      "size": "298721",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "52389a853f0b0d7d134147a1be842675e5c67e40",
+      "murmur": "3490242281"
+    },
+    {
+      "file": "/mods/modmenu-11.0.4.jar",
+      "size": "973059",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "8af1b0b9ee18eab5cd5e5c97c497f0e473c49e9a",
+      "murmur": "2045004126"
+    },
+    {
+      "file": "/mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
+      "size": "3597353",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "2390523f45dc5204e82cfb23ecf4f34dfcc25d1e",
+      "murmur": "2114035323"
+    },
+    {
+      "file": "/mods/Ping-Wheel-1.12.2-fabric-1.21.1.jar",
+      "size": "152703",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "647c326ed26a8d085e75b04d3fbc9846cf974799",
+      "murmur": "1816249571"
+    },
+    {
+      "file": "/mods/lithium-fabric-0.15.3+mc1.21.1.jar",
+      "size": "797398",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "c4a1c2b6de9915ac77ae46a005509d4acf09535d",
+      "murmur": "3126405163"
+    },
+    {
+      "file": "/mods/ImmediatelyFast-Fabric-1.6.10+1.21.1.jar",
+      "size": "342770",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "ff2be016b12128fc0cd875a21a307d681edde817",
+      "murmur": "1825094512"
+    },
+    {
+      "file": "/mods/spawn-animations-compats-15.0.jar",
+      "size": "77724",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "0b46dd9b3ea9fe814cc91c90c82976bbed285ba1",
+      "murmur": "2653778960"
+    },
+    {
+      "file": "/mods/IllagerInvasion-v21.1.6-1.21.1-Fabric.jar",
+      "size": "2336674",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "9bffd7c89b1f1b0d671bcac68363000dd08239c7",
+      "murmur": "869490764"
+    },
+    {
+      "file": "/mods/deeperdarker-fabric-1.21-1.3.3-plus-b.jar",
+      "size": "17977802",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "aa5617f608fedd5415f12af459e4e9966b50ef8c",
+      "murmur": "1668564090"
+    },
+    {
+      "file": "/mods/Jade-1.21.1-Fabric-15.10.5.jar",
+      "size": "739009",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "ec3bf463b891c2b2400ed5bb01c0b3d67de4170a",
+      "murmur": "598922761"
+    },
+    {
+      "file": "/mods/essential_commands-0.35.2-mc1.21.jar",
+      "size": "1442941",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "1dda78e1ecace03b1a622611ef8783bb1259dc91",
+      "murmur": "3502250719"
+    },
+    {
+      "file": "/mods/DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+      "size": "11864952",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "67c35d9a55e1f16ae5b7b00d180f61a1578476fb",
+      "murmur": "820986961"
+    },
+    {
+      "file": "/mods/entity_model_features-3.2.4-1.21-fabric.jar",
+      "size": "565280",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "4538d0eec804c3a8f8c3a6809f687e362df588cf",
+      "murmur": "1561361412"
+    },
+    {
+      "file": "/mods/Ksyxis-1.4.3.jar",
+      "size": "26968",
+      "type": "mod",
+      "editable": true,
+      "forceCopy": false,
+      "sha1": "6f4b2ea7827da8136bdf436457a2ba3fcdb2120e",
+      "murmur": "122658441"
+    }
+  ],
+  "nonModpackFilesToDelete": []
+}
